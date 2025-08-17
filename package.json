@@ -1,0 +1,19 @@
+{
+  "name": "tool-augmented-llm",
+  "version": "1.0.0",
+  "description": "A Tool-Augmented LLM is a large language model that is enhanced with external tools, APIs, or functions to overcome its natural limitations (like outdated knowledge, lack of computation, or inability to interact with the real world).",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@langchain/core": "^0.3.71",
+    "@langchain/langgraph": "^0.4.5",
+    "axios": "^1.11.0",
+    "dotenv": "^17.2.1"
+  }
+}
